@@ -1,0 +1,8 @@
+{
+  "name": "NeuroTrack VN",
+  "description": "Ứng dụng hỗ trợ theo dõi sức khỏe thần kinh và vận động cho người cao tuổi, tích hợp AI.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
